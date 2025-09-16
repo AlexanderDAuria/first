@@ -5,12 +5,13 @@
 using namespace std;
 int main()
 {
-    char first, middle, last;
-    first = 'A';
-    middle = 'L';
-    last = 'D';
-    cout << first << middle << last << endl;
-    cout << "test";
+    string name, address, phoneNumber;
+    name = "Alexander";
+    address = "123 public code St.";
+    phoneNumber = "123-456-8901";
+    cout << name << endl;
+    cout << address << endl;
+    cout << phoneNumber << endl;
     return 0;
 }
 
