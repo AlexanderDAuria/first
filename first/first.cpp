@@ -10,6 +10,7 @@ int main()
     middle = 'L';
     last = 'D';
     cout << first << middle << last << endl;
+    cout << "test";
     return 0;
 }
 
